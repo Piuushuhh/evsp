@@ -1,0 +1,12 @@
+pandas
+numpy
+pyarrow
+scikit-learn
+fastapi
+uvicorn
+joblib
+pydantic
+python-multipart
+openpyxl
+pytest
+httpx

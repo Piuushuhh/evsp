@@ -39,3 +39,4 @@ npm.cmd run dev
 - [I-BLEND dataset](https://i-blend.github.io/), including its bundled energy and occupancy READMEs.
 - [CEA CO₂ Baseline Database v21.0, Appendix C Table B](https://cea.nic.in/api/cdm-report-version/view-pdf/hi/78#page=27): weighted average including renewables and cross-border transfers, FY 2023–24, 0.727 tCO₂/MWh (= 0.727 kgCO₂/kWh). Used for indicative impact only.
 "# evsp" 
+"# evsp"  git init git add .  git commit -m " commit" git branch -M main git remote add origin https://github.com/Piuushuhh/evsp.git git push -u origin main

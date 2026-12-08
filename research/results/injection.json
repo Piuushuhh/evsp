@@ -1,0 +1,28 @@
+{
+  "experiment": "synthetic positive energy injection on common held-out observed-occupancy rows",
+  "rows": 24137,
+  "injected_rows": 1208,
+  "seed": 42,
+  "models": {
+    "consumption": {
+      "precision": 0.3894542090656799,
+      "recall": 0.6970198675496688,
+      "f1": 0.49970326409495547,
+      "false_positive_rate": 0.057569017401543895,
+      "tp": 842,
+      "fp": 1320,
+      "fn": 366,
+      "tn": 21609
+    },
+    "occupancy": {
+      "precision": 0.40512333965844405,
+      "recall": 0.706953642384106,
+      "f1": 0.5150784077201448,
+      "false_positive_rate": 0.0546905665314667,
+      "tp": 854,
+      "fp": 1254,
+      "fn": 354,
+      "tn": 21675
+    }
+  }
+}

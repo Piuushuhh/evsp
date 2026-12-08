@@ -1,0 +1,20 @@
+{
+  "consumption": {
+    "train_rows": 158212,
+    "test_rows": 33902,
+    "mae_kwh": 1.763410277343005,
+    "rmse_kwh": 3.2873062041772863,
+    "wape": 0.11646201614518002,
+    "common_occupancy_test_rows": 24137,
+    "common_test_mae_kwh": 1.9107827811128417
+  },
+  "occupancy": {
+    "train_rows": 117185,
+    "test_rows": 24137,
+    "mae_kwh": 1.902107076420074,
+    "rmse_kwh": 3.440617902050436,
+    "wape": 0.1146494750528187,
+    "common_occupancy_test_rows": 24137,
+    "common_test_mae_kwh": 1.902107076420074
+  }
+}

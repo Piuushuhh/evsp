@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.npm-cache/
+__pycache__/
+.pytest_cache/
+*.db
+data/raw/iblend/*.zip
+data/raw/iblend/extracted/
+data/processed/
+models/trained/
+*.tmp

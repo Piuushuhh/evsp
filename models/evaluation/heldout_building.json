@@ -1,0 +1,18 @@
+{
+  "consumption": {
+    "held_out_building": "Academic",
+    "train_rows": 159491,
+    "test_rows": 3668,
+    "mae_kwh": 6.584409035019385,
+    "rmse_kwh": 10.869057920230281,
+    "wape": 0.18544425978000667
+  },
+  "occupancy": {
+    "held_out_building": "Academic",
+    "train_rows": 117329,
+    "test_rows": 3668,
+    "mae_kwh": 6.283397417961686,
+    "rmse_kwh": 10.434966454883497,
+    "wape": 0.1769665245400538
+  }
+}

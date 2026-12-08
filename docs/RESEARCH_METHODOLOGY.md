@@ -1,0 +1,3 @@
+# Research methodology
+
+Question: does occupancy and academic calendar reduce false-positive after-hours alerts relative to consumption-only analysis? The supplied data lacks confirmed waste labels, so observational alerts cannot answer that question directly. `research/experiments/injection.py` injects excess energy into 5% of the common chronological test rows using seed 42, leaving raw data unchanged. It compares both models at a fixed 5 kWh excess threshold. Results in `research/results/injection.json` are synthetic experiment outcomes, not measured energy waste. A building-held-out validation and actual confirmed incidents are still needed for the research question.

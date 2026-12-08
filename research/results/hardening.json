@@ -1,0 +1,188 @@
+{
+  "kind": "observational prediction error, not waste labels",
+  "difference": "occupancy MAE minus consumption MAE",
+  "seed": 42,
+  "replicates": 2000,
+  "periods": {
+    "validation": {
+      "rows": 25866,
+      "start": "2016-11-01 15:00:00",
+      "end": "2017-05-28 05:00:00",
+      "per_building": {
+        "Academic": {
+          "consumption": 1.6806638234922777,
+          "occupancy": 1.7936224767930795,
+          "difference": 0.11295865330080136
+        },
+        "Boys_main": {
+          "consumption": 2.507159449349043,
+          "occupancy": 2.483660027821942,
+          "difference": -0.02349942152710099
+        },
+        "Facilities": {
+          "consumption": 0.6713046463666437,
+          "occupancy": 0.6567043111542247,
+          "difference": -0.014600335212418944
+        },
+        "Girls_main": {
+          "consumption": 0.8200598633908669,
+          "occupancy": 0.816058047669473,
+          "difference": -0.004001815721394108
+        },
+        "Lecture": {
+          "consumption": 0.26277938661439687,
+          "occupancy": 0.2879331579440605,
+          "difference": 0.02515377132966365
+        },
+        "Library": {
+          "consumption": 0.8751793398558952,
+          "occupancy": 0.8919179654333471,
+          "difference": 0.016738625577452034
+        },
+        "Mess": {
+          "consumption": 2.680651494643558,
+          "occupancy": 2.668681337986603,
+          "difference": -0.01197015665695434
+        }
+      },
+      "bootstrap": {
+        "1": {
+          "blocks": 160,
+          "difference_kwh": 0.014257415045157559,
+          "ci95_percentile_kwh": [
+            0.0038534888241179566,
+            0.02466623831248156
+          ]
+        },
+        "7": {
+          "blocks": 24,
+          "difference_kwh": 0.014257415045157559,
+          "ci95_percentile_kwh": [
+            -0.0029842128756162522,
+            0.03151755678153057
+          ]
+        },
+        "14": {
+          "blocks": 12,
+          "difference_kwh": 0.014257415045157559,
+          "ci95_percentile_kwh": [
+            -0.007599093743606995,
+            0.036200160186453695
+          ]
+        }
+      }
+    },
+    "test": {
+      "rows": 24137,
+      "start": "2017-05-28 06:00:00",
+      "end": "2017-11-03 23:00:00",
+      "per_building": {
+        "Academic": {
+          "consumption": 3.750280153598707,
+          "occupancy": 3.565608239175362,
+          "difference": -0.18467191442334494
+        },
+        "Boys_main": {
+          "consumption": 2.4440734933042205,
+          "occupancy": 2.5343968285502556,
+          "difference": 0.09032333524603532
+        },
+        "Facilities": {
+          "consumption": 1.1061132642252332,
+          "occupancy": 1.052253091839456,
+          "difference": -0.053860172385777234
+        },
+        "Girls_main": {
+          "consumption": 0.6872478837514212,
+          "occupancy": 0.7536606869084299,
+          "difference": 0.06641280315700854
+        },
+        "Lecture": {
+          "consumption": 0.31863911303029974,
+          "occupancy": 0.33207525881564925,
+          "difference": 0.013436145785349528
+        },
+        "Library": {
+          "consumption": 1.912310823229998,
+          "occupancy": 1.9715036717444732,
+          "difference": 0.05919284851447538
+        },
+        "Mess": {
+          "consumption": 3.292683356013659,
+          "occupancy": 3.2749487069865015,
+          "difference": -0.01773464902715751
+        }
+      },
+      "bootstrap": {
+        "1": {
+          "blocks": 160,
+          "difference_kwh": -0.008675704692767672,
+          "ci95_percentile_kwh": [
+            -0.020416038209988455,
+            0.0027871045696975126
+          ]
+        },
+        "7": {
+          "blocks": 23,
+          "difference_kwh": -0.008675704692767672,
+          "ci95_percentile_kwh": [
+            -0.02141426232608368,
+            0.004286854845868198
+          ]
+        },
+        "14": {
+          "blocks": 12,
+          "difference_kwh": -0.008675704692767672,
+          "ci95_percentile_kwh": [
+            -0.022299383242942238,
+            0.003178977980574096
+          ]
+        }
+      }
+    }
+  },
+  "low_occupancy_sensitivity": {
+    "0.05": {
+      "training_thresholds": {
+        "Academic": 14.0,
+        "Boys_main": 52.666666666666664,
+        "Facilities": 1.0,
+        "Girls_main": 23.166666666666668,
+        "Lecture": 1.0,
+        "Library": 2.0,
+        "Mess": 4.833333333333333
+      },
+      "test_rows_below_threshold": 1091,
+      "test_denominator": 24137,
+      "recommendations_enabled": false
+    },
+    "0.1": {
+      "training_thresholds": {
+        "Academic": 17.5,
+        "Boys_main": 66.66666666666667,
+        "Facilities": 1.5,
+        "Girls_main": 30.666666666666668,
+        "Lecture": 1.0,
+        "Library": 3.3333333333333335,
+        "Mess": 7.833333333333333
+      },
+      "test_rows_below_threshold": 1692,
+      "test_denominator": 24137,
+      "recommendations_enabled": false
+    },
+    "0.2": {
+      "training_thresholds": {
+        "Academic": 23.833333333333332,
+        "Boys_main": 104.0,
+        "Facilities": 2.1666666666666665,
+        "Girls_main": 54.63333333333336,
+        "Lecture": 1.5,
+        "Library": 6.666666666666667,
+        "Mess": 15.666666666666666
+      },
+      "test_rows_below_threshold": 3839,
+      "test_denominator": 24137,
+      "recommendations_enabled": false
+    }
+  }
+}

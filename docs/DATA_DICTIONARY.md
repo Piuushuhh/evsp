@@ -1,0 +1,7 @@
+# Data dictionary
+
+`hour`: local Asia/Kolkata hour. `building`: power meter name. `kwh`: sum of valid power sample intervals in kWh. `samples`: readings present. `valid_samples`: readings integrated over a 1–300 second interval. `occupancy_count`: mean reported occupancy in the hour, nullable. `occupancy_status`: OCCUPIED, UNOCCUPIED or UNKNOWN. `working_day` and `activity`: supplied academic calendar fields. Missing occupancy is UNKNOWN. Source power is in watts; energy is `W × seconds / 3,600,000`.
+
+`occupancy_provenance` is OBSERVED when at least one valid source reading falls in the same Asia/Kolkata hour, MISSING for an hour inside that building's source coverage with no valid reading, and UNAVAILABLE outside source coverage or for a CSV upload without an occupancy source. UNALIGNED is reserved for future alignment failures; none were identified by the current exact-hour join. `occupancy_source_file`, `occupancy_source_timestamp` (latest contributing source reading), `occupancy_alignment_method`, `occupancy_observations`, and `occupancy_quality_flags` explain each result. MISSING and UNAVAILABLE have null occupancy values and UNKNOWN status.
+
+Mappings: Academic–ACB, Boys_main–BH, Girls_main–GH, Facilities–SRB, Lecture–LCB, Library–LB, Mess–DB. Hostel backup meters are excluded to avoid ambiguous double counting. Weather comparison data starts in 2018 and is not joined without overlap verification.
